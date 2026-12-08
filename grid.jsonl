@@ -1,0 +1,9 @@
+{"tag": "m_muon_lr0.01", "cmd": "python3 rf.py --K 16384 --opt muon --lr 0.01 --tag grid_m_muon_lr0.01", "metric": "val", "expected": 0.4971, "tol": 0.02}
+{"tag": "m_adam_lr0.01", "cmd": "python3 rf.py --K 16384 --opt adam --lr 0.01 --tag grid_m_adam_lr0.01", "metric": "val", "expected": 0.5435, "tol": 0.02}
+{"tag": "m_normuon_lr0.02", "cmd": "python3 rf.py --K 16384 --opt normuon --lr 0.02 --tag grid_m_normuon_lr0.02", "metric": "val", "expected": 0.4842, "tol": 0.02}
+{"tag": "m_ademamix_a2", "cmd": "python3 rf.py --K 16384 --opt muon --lr 0.01 --alpha3 2 --ema3 0.999 --tag grid_m_ademamix_a2", "metric": "val", "expected": 0.461, "tol": 0.02}
+{"tag": "m_sag_lr0.02_c0.5", "cmd": "python3 rf.py --K 16384 --opt sag --lr 0.02 --sagc 0.5 --tag grid_m_sag_lr0.02_c0.5", "metric": "val", "expected": 0.3692, "tol": 0.02}
+{"tag": "m_temper0.4", "cmd": "python3 rf.py --K 16384 --opt muon --lr 0.01 --salpha 0.4 --tag grid_m_temper0.4", "metric": "val", "expected": 0.187, "tol": 0.02}
+{"tag": "k8192_muon", "cmd": "python3 rf.py --K 8192 --opt muon --lr 0.01 --tag grid_k8192_muon", "metric": "val", "expected": 0.0966, "tol": 0.02}
+{"tag": "k32768_muon", "cmd": "python3 rf.py --K 32768 --opt muon --lr 0.01 --tag grid_k32768_muon", "metric": "val", "expected": 0.9567, "tol": 0.02}
+{"tag": "k32768_sag", "cmd": "python3 rf.py --K 32768 --opt sag --lr 0.02 --sagc 0.5 --tag grid_k32768_sag", "metric": "val", "expected": 0.8327, "tol": 0.02}

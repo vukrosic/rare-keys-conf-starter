@@ -1,0 +1,7 @@
+python3 rf.py --K 8192 --opt muon --lr 0.01 --tag k8192_muon
+python3 rf.py --K 8192 --opt sag --lr 0.02 --sagc 0.5 --tag k8192_sag
+python3 rf.py --K 8192 --opt muon --lr 0.01 --salpha 0.4 --tag k8192_temper0.4
+python3 rf.py --K 8192 --opt muon --lr 0.01 --alpha3 2 --ema3 0.999 --tag k8192_ademamix
+python3 rf.py --K 32768 --opt muon --lr 0.01 --alpha3 2 --ema3 0.999 --tag k32768_ademamix
+python3 rf.py --K 8192 --opt adam --lr 0.01 --tag k8192_adam
+python3 rf.py --K 32768 --opt adam --lr 0.01 --tag k32768_adam

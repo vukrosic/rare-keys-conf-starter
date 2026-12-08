@@ -1,0 +1,30 @@
+python3 rf.py --K 16384 --opt muon --lr 0.005 --tag m_muon_lr0.005
+python3 rf.py --K 16384 --opt muon --lr 0.01 --tag m_muon_lr0.01
+python3 rf.py --K 16384 --opt muon --lr 0.02 --tag m_muon_lr0.02
+python3 rf.py --K 16384 --opt muon --lr 0.03 --tag m_muon_lr0.03
+python3 rf.py --K 16384 --opt adam --lr 0.003 --tag m_adam_lr0.003
+python3 rf.py --K 16384 --opt adam --lr 0.01 --tag m_adam_lr0.01
+python3 rf.py --K 16384 --opt adam --lr 0.03 --tag m_adam_lr0.03
+python3 rf.py --K 16384 --opt normuon --lr 0.01 --tag m_normuon_lr0.01
+python3 rf.py --K 16384 --opt normuon --lr 0.02 --tag m_normuon_lr0.02
+python3 rf.py --K 16384 --opt polar --lr 0.01 --tag m_polar_lr0.01
+python3 rf.py --K 16384 --opt muon --lr 0.01 --alpha3 2 --ema3 0.999 --tag m_ademamix_a2
+python3 rf.py --K 16384 --opt muon --lr 0.01 --alpha3 5 --ema3 0.999 --tag m_ademamix_a5
+python3 rf.py --K 16384 --opt muon --lr 0.01 --lw 0.3 --tag m_lw0.3
+python3 rf.py --K 16384 --opt muon --lr 0.01 --lw 0.6 --tag m_lw0.6
+python3 rf.py --K 16384 --opt sag --lr 0.01 --sagc 0.5 --tag m_sag_lr0.01_c0.5
+python3 rf.py --K 16384 --opt sag --lr 0.01 --sagc 1.0 --tag m_sag_lr0.01_c1.0
+python3 rf.py --K 16384 --opt sag --lr 0.02 --sagc 0.5 --tag m_sag_lr0.02_c0.5
+python3 rf.py --K 16384 --opt sag --lr 0.02 --sagc 1.0 --tag m_sag_lr0.02_c1.0
+python3 rf.py --K 16384 --opt sagadam --lr 0.01 --tag m_sagadam_lr0.01
+python3 rf.py --K 16384 --opt muon --lr 0.01 --salpha 0.8 --tag m_temper0.8
+python3 rf.py --K 16384 --opt muon --lr 0.01 --salpha 0.6 --tag m_temper0.6
+python3 rf.py --K 16384 --opt muon --lr 0.01 --salpha 0.4 --tag m_temper0.4
+python3 rf.py --K 16384 --opt muon --lr 0.01 --salpha 0.2 --tag m_temper0.2
+python3 rf.py --K 16384 --opt sag --lr 0.02 --sagc 0.25 --salpha 0.4 --tag m_temper0.4_sag
+python3 rf.py --K 4096 --opt muon --lr 0.01 --tag k4096_muon
+python3 rf.py --K 4096 --opt sag --lr 0.02 --sagc 0.5 --tag k4096_sag
+python3 rf.py --K 4096 --opt muon --lr 0.01 --salpha 0.4 --tag k4096_temper0.4
+python3 rf.py --K 32768 --opt muon --lr 0.01 --tag k32768_muon
+python3 rf.py --K 32768 --opt sag --lr 0.02 --sagc 0.5 --tag k32768_sag
+python3 rf.py --K 32768 --opt muon --lr 0.01 --salpha 0.4 --tag k32768_temper0.4
